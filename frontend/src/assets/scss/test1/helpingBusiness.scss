@@ -1,0 +1,93 @@
+@import './var';
+@import './mixin';
+
+.helpingBusinessBlock {
+    width: 80vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    @media (min-width: 768px) and (max-width: 1199px) {
+        width: 96vw;
+    }
+    @media (min-width: 320px) and (max-width: 767px) {
+        width: 98vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 16px;
+    }
+    .helpingTextInfo {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+        gap: 16px;
+        h2 {
+            font-size: 25px;
+            font-weight: bold;
+            color: $dark_gray;
+            margin: 0;
+            padding: 0;
+            @media (min-width: 320px) and (max-width: 767px) {
+                text-align: center;
+            }
+            span {
+                font-size: 25px;
+                font-weight: bold;
+                color: $primal_color;
+                margin: 0;
+                padding: 0;
+            }
+        }
+        p {
+            font-size: 12px;
+            color: $black;
+            margin: 0;
+            padding: 0;
+        }
+    }
+    .helpingStatsInfo {
+        width: 20vw;
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        flex-wrap: wrap;
+        gap: 50px;
+        @media (min-width: 1060px) and (max-width: 1629px) {
+            width: 30vw;
+        }
+        @media (min-width: 768px) and (max-width: 1059px) {
+            width: 42vw;
+        }
+        .itemStats {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            .itemStatsText {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 6px;
+                @media (min-width: 320px) and (max-width: 767px) {
+                    justify-content: center;
+                    align-items: start;
+                }
+                p {
+                    font-size: 20px;
+                    font-weight: bold;
+                    color: $dark_gray;
+                    margin: 0;
+                    padding: 0;
+                }
+                span {
+                    font-size: 12px;
+                    color: $gray;
+                    margin: 0;
+                    padding: 0;
+                }
+            }
+        }
+    }
+}

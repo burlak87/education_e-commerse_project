@@ -1,0 +1,44 @@
+@import './var';
+@import './mixin';
+
+.informationBlock {
+    width: 70vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    @media (min-width: 320px) and (max-width: 991px) {
+        width: 96vw;
+    }
+    @media (min-width: 320px) and (max-width: 767px) {
+        flex-direction: column;
+    }
+    section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 20px;
+        @media (min-width: 320px) and (max-width: 767px) {
+            align-items: center;
+        }
+        h4 {
+            font-size: 25px;
+            font-weight: bold;
+            color: $dark_gray;
+            margin: 0;
+            padding: 0;
+            @media (min-width: 320px) and (max-width: 767px) {
+                text-align: center;
+            }
+        }
+        p {
+            font-size: 10px;
+            color: $gray;
+            margin: 0;
+            padding: 0;
+            @media (min-width: 320px) and (max-width: 767px) {
+                text-align: center;
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+@import './var';
+@import './mixin';
+
+.manage {
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    @media (min-width: 320px) and (max-width: 550px) {
+        width: 96vw;
+    }
+    h2 {
+        font-size: 25px;
+        font-weight: bold;
+        color: $dark_gray;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+    p {
+        font-size: 12px;
+        color: $gray;
+        margin: 0;
+        padding-bottom: 20px;
+    }
+    .communityContainer {
+        width: 80vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        @media (min-width: 320px) and (max-width: 767px) {
+            width: 92vw;
+        }
+        @media (min-width: 320px) and (max-width: 767px) {
+            width: 96vw;
+            flex-direction: column;
+        }
+        .advantages {
+            width: 10vw;
+            height: 12vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            @media (min-width: 768px) and (max-width: 1199px) {
+                width: 20vw;
+                height: 18vh;
+                justify-content: start;
+            }
+            @media (min-width: 320px) and (max-width: 767px) {
+                width: 32vw;
+                height: 20vh;
+            }
+            @media (min-width: 320px) and (max-width: 767px) {
+                width: 60vw;
+                height: 16vh;
+            }
+            h3 {
+                font-size: 20px;
+                font-weight: bold;
+                color: $dark_gray;
+                text-align: center;
+                margin: 0;
+                padding: 0;
+            }
+            p {
+                font-size: 10px;
+                color: $gray;
+                text-align: center;
+                margin: 0;
+                padding: 0;
+            }
+        }
+    }
+}

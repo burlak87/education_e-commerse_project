@@ -1,0 +1,57 @@
+@import './var';
+@import './mixin';
+
+.mainBlock {
+    width: 80vw;
+    height: 44vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    @media (min-width: 320px) and (max-width: 767px) {
+        width: 96vw;
+    }
+    @media (min-width: 320px) and (max-width: 550px) {
+        height: 54vh;
+        flex-direction: column;
+        gap: 16px;
+    }
+    section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 16px;
+        @media (min-width: 320px) and (max-width: 550px) {
+            align-items: center;
+        }
+        h2 {
+            font-size: 44px;
+            font-weight: bold;
+            color: $dark_gray;
+            margin: 0;
+            padding: 0;
+            @media (min-width: 320px) and (max-width: 767px) {
+                font-size: 24px;
+            }
+            @media (min-width: 320px) and (max-width: 550px) {
+                text-align: center;
+            }
+            span {
+                font-size: 44px;
+                font-weight: bold;
+                color: $primal_color;
+                margin: 0;
+                padding: 0;
+                @media (min-width: 320px) and (max-width: 767px) {
+                    font-size: 24px;
+                }
+            }
+        }
+        p {
+            font-size: 12px;
+            color: $gray;
+            margin: 0;
+            padding: 0;
+        }
+    }
+}
