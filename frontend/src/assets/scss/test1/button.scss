@@ -1,0 +1,15 @@
+@import './var';
+@import './mixin';
+
+button {
+    height: 36px;
+    color: $white;
+    background-color: $primal_color;
+    border-radius: 3px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 0 5vw;
+}
