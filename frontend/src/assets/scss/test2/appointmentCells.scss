@@ -1,0 +1,323 @@
+@import "../var";
+@import "../mixin";
+@import "../fonts";
+
+.discount-section {
+  width: 100vw;
+  background-color: $light-bg;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+
+  .container {
+    background-color: $white-text;
+    width: 60vw;
+    display: flex;
+    box-shadow: 0 10px 20px rgba(35, 35, 35, 0.1);
+    border-radius: 6px;
+    overflow: hidden;
+
+    .content-left {
+      padding: 40px 50px;
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .discount-label {
+        text-transform: uppercase;
+        color: $gray-text;
+        font-weight: 600;
+        font-size: 13px;
+        letter-spacing: 1.8px;
+        margin: 0 0 15px 0;
+      }
+
+      .discount-title {
+        color: $dark-text;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 1.15;
+        margin: 0 0 20px 0;
+      }
+
+      .discount-desc {
+        font-size: 14px;
+        color: $gray-text;
+        line-height: 1.5;
+        margin-bottom: 40px;
+      }
+
+      .contact-discount {
+        display: flex;
+        border: $bd;
+        width: fit-content;
+        border-radius: 3px;
+        overflow: hidden;
+        box-shadow: 0 3px 10px rgb(0 0 0 / 0.08);
+
+        .contact-info {
+          background-color: $white-text;
+          padding: 15px 20px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          font-size: 13px;
+          color: $dark-text;
+
+          p {
+            margin: 0 0 10px 0;
+            display: flex;
+            align-items: center;
+            strong {
+              margin-left: 6px;
+              margin-right: 4px;
+            }
+            .dots {
+              display: inline-block;
+              width: 6px;
+              height: 6px;
+              background-color: $gray-text;
+              border-radius: 50%;
+              margin-right: 8px;
+              position: relative;
+
+              &::before,
+              &::after {
+                content: '';
+                width: 6px;
+                height: 6px;
+                background-color: $gray-text;
+                border-radius: 50%;
+                position: absolute;
+                top: 0;
+              }
+              &::before {
+                left: -10px;
+              }
+              &::after {
+                left: 10px;
+              }
+            }
+          }
+        }
+
+        .flat-offer {
+          background-color: $dark-text;
+          color: $white-text;
+          padding: 20px 25px;
+          text-align: center;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+
+          .get-flat {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin: 0 0 6px 0;
+          }
+
+          .percent {
+            font-size: 42px;
+            font-weight: 900;
+            margin: 0;
+            span {
+              font-size: 30px;
+            }
+          }
+
+          .discount-text {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            margin-top: 6px;
+          }
+        }
+      }
+    }
+
+    .content-right {
+      background-color: $white-text;
+      width: 50%;
+      padding: 40px 50px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .input-group {
+        margin-bottom: 20px;
+
+        label {
+          display: flex;
+          align-items: center;
+          border: $bd;
+          border-radius: 3px;
+          padding: 10px 12px;
+          font-size: 14px;
+          color: $dark-text;
+          background-color: transparent;
+          cursor: text;
+
+          .icon {
+            margin-right: 10px;
+          }
+
+          input,
+          textarea {
+            border: none;
+            outline: none;
+            width: 100%;
+            font-size: 14px;
+            color: $dark-text;
+            background-color: transparent;
+            font-family: inherit;
+          }
+        }
+      }
+
+      .textarea-group {
+        label {
+          textarea {
+            resize: none;
+            min-height: 85px;
+            padding-top: 8px;
+          }
+        }
+      }
+
+      .btn-submit {
+        margin-top: 10px;
+        background-color: $gray-text;
+        border: none;
+        color: $white-text;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        padding: 14px 0;
+        border-radius: 3px;
+        cursor: pointer;
+        width: 100%;
+
+        &:hover {
+          background-color: darken($gray-text, 10%);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1199px) and (min-width: 992px) {
+  .discount-section .container {
+    flex-direction: column;
+    width: 80vw;
+
+    .content-left,
+    .content-right {
+      width: 100%;
+      padding: 0;
+      justify-content: center;
+      align-items: center;
+      .input-group {
+        width: 80%;
+        label {
+          width: 100%;
+        }
+      }
+    }
+
+    .content-left {
+      order: 1;
+      text-align: center;
+
+      .discount-title {
+        font-size: 28px;
+      }
+
+      .contact-discount {
+        justify-content: center;
+      }
+    }
+
+    .content-right {
+      order: 2;
+    }
+  }
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+  .discount-section .container {
+    flex-direction: column;
+    width: 90vw;
+
+    .content-left,
+    .content-right {
+      width: 100%;
+      padding: 0;
+      justify-content: center;
+      align-items: center;
+      .input-group {
+        width: 80%;
+        label {
+          width: 100%;
+        }
+      }
+    }
+
+    .content-left {
+      order: 1;
+      text-align: center;
+
+      .discount-title {
+        font-size: 28px;
+      }
+
+      .contact-discount {
+        justify-content: center;
+      }
+    }
+
+    .content-right {
+      order: 2;
+    }
+  }
+}
+
+@media (max-width: 767px) and (min-width: 305px) {
+  .discount-section .container {
+    flex-direction: column;
+    width: 100vw;
+
+    .content-left,
+    .content-right {
+      width: 100%;
+      padding: 0;
+      justify-content: center;
+      align-items: center;
+      .input-group {
+        width: 80%;
+        label {
+          width: 100%;
+        }
+      }
+    }
+
+    .content-left {
+      order: 1;
+      text-align: center;
+
+      .discount-title {
+        font-size: 28px;
+      }
+
+      .contact-discount {
+        justify-content: center;
+      }
+    }
+
+    .content-right {
+      order: 2;
+    }
+  }
+}

@@ -1,0 +1,153 @@
+@import "../var";
+@import "../mixin";
+@import "../fonts";
+
+.follow {
+  display: flex;
+  gap: 40px;
+  padding: 40px 80px;
+  background-color: $white-text;
+  color: $dark-text;
+  .followContent {
+    flex: 1 1 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    & > * {
+      margin: 0;
+    }
+    span {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: $light-blue;
+    }
+    h2 {
+      font-size: 40px;
+      font-weight: 900;
+      line-height: 1.1;
+      color: $dark-text;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: $gray-text;
+      max-width: 400px;
+    }
+  }
+  .followImage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+}
+button {
+  width: 250px;
+  height: 65px;
+  background-color: $light-blue;
+  color: $white-text;
+  border: $bd;
+}
+
+@media (max-width: 1199px) and (min-width: 992px) {
+  .follow {
+    flex-direction: column;
+    padding: 36px 40px;
+    gap: 32px;
+    .followContent {
+      flex: none;
+      order: 1;
+      align-items: flex-start;
+      max-width: 600px;
+      margin: 0 auto 24px;
+      text-align: center;
+    }
+    .followImage {
+      order: 2;
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: auto auto;
+      gap: 20px;
+    }
+  }
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+  .follow {
+    flex-direction: column;
+    padding: 36px 40px;
+    gap: 32px;
+    .followContent {
+      width: 94vw;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: none;
+      order: 1;
+      align-items: flex-start;
+      max-width: 600px;
+      margin: 0 auto 24px;
+      text-align: center;
+      p {
+        max-width: 76vw;
+      }
+    }
+    .followImage {
+      order: 2;
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: auto auto;
+      gap: 20px;
+    }
+  }
+  .followContentImage {
+    img {
+      width: 80vw;
+    }
+  }
+}
+
+@media (max-width: 767px) and (min-width: 305px) {
+  .follow {
+    flex-direction: column;
+    padding: 36px 40px;
+    gap: 32px;
+    .followContent {
+      width: 94vw;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex: none;
+      order: 1;
+      align-items: flex-start;
+      max-width: 600px;
+      margin: 0 auto 24px;
+      text-align: center;
+      p {
+        max-width: 76vw;
+      }
+    }
+    .followImage {
+      order: 2;
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: auto auto;
+      gap: 20px;
+    }
+  }
+  .followContentImage {
+    img {
+      width: 80vw;
+    }
+  }
+}

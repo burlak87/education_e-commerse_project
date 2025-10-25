@@ -1,0 +1,140 @@
+@import "../var";
+@import "../mixin";
+@import "../fonts";
+
+.appointment {
+  width: 100vw;
+  background-color: $light-bg;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+  .appointmentTitle {
+    text-align: center;
+    margin-bottom: 40px;
+    span {
+      font-size: 12px;
+      text-transform: uppercase;
+      color: $light-blue;
+      letter-spacing: 1.5px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: 36px;
+      font-weight: 800;
+      color: $dark-text;
+      margin-bottom: 12px;
+    }
+    p {
+      font-size: 16px;
+      color: $gray-text;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.4;
+    }
+  }
+  .appointmentForm {
+    background: $white-text;
+    padding: 40px 50px;
+    box-shadow: 0 8px 27px rgba(0, 0, 0, 0.09);
+    max-width: 920px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+    .inputRow {
+      width: 88%;
+      display: flex;
+      gap: 30px;
+      .inputField {
+        position: relative;
+        flex: 1;
+        border: $bd;
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+        .icon {
+          width: 24px;
+          height: 24px;
+          margin-right: 12px;
+          color: $light-blue;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 18px;
+        }
+        input,
+        textarea {
+          border: none;
+          outline: none;
+          font-size: 14px;
+          color: $dark-text;
+          flex-grow: 1;
+          background: transparent;
+          padding: 14px 0;
+          font-family: inherit;
+          resize: none;
+        }
+      }
+      .textareaField {
+        flex: 2;
+        textarea {
+          min-height: 52px;
+        }
+      }
+      .btnSubmit {
+        flex: 1;
+        background-color: $light-blue;
+        color: $white-text;
+        font-weight: 700;
+        font-size: 14px;
+        text-transform: uppercase;
+        border: none;
+        cursor: pointer;
+        letter-spacing: 1.5px;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: $light-blue;
+        }
+      }
+    }
+    .lastRow {
+      gap: 20px;
+    }
+    .appointmentFooter {
+      margin-top: 20px;
+      font-size: 13px;
+      color: $light-blue;
+      max-width: 600px;
+      text-align: center;
+      strong {
+        font-weight: 600;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) and (min-width: 305px) {
+  .appointment {
+    .appointmentForm {
+      .inputRow {
+        width: 100vw;
+        flex-direction: column;
+        .inputField {
+          width: 100vw;
+          border: $bd;
+        }
+      }
+    }
+  }
+}
